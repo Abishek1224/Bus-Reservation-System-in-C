@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1749397647 source:d:\abbu\study\2nd sem\project\pbl\3\bus\main.c
+	"raylib.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
